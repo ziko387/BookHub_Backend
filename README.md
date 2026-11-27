@@ -11,9 +11,9 @@ A modern online platform where authors upload novels, readers discover amazing s
 
 <br/>
 
-![GitHub repo size](https://img.shields.io/github/repo-size/YOUR_USERNAME/NovelHub?color=blue&style=for-the-badge)
-![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/NovelHub?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/YOUR_USERNAME/NovelHub?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/ziko287/NovelHub?color=blue&style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/ziko387/NovelHub?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/ziko387/NovelHub?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 </div>
@@ -81,7 +81,7 @@ Follow these instructions to set up NovelHub locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/NovelHub.git
+git clone https://github.com/ziko387/NovelHub.git
 ```
 
 ### 2. Navigate to the Project
